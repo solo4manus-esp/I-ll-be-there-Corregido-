@@ -1,0 +1,51 @@
+[gd_scene format=3 uid="uid://bpg375l4nace6"]
+
+[ext_resource type="PackedScene" uid="uid://cci1nruhiov" path="res://scenes/player.tscn" id="1_nnsk1"]
+
+[sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_5ewv6"]
+sky_horizon_color = Color(0.66224277, 0.6717428, 0.6867428, 1)
+ground_horizon_color = Color(0.66224277, 0.6717428, 0.6867428, 1)
+
+[sub_resource type="Sky" id="Sky_lbf0t"]
+sky_material = SubResource("ProceduralSkyMaterial_5ewv6")
+
+[sub_resource type="Environment" id="Environment_t2v0m"]
+background_mode = 2
+sky = SubResource("Sky_lbf0t")
+
+[sub_resource type="BoxMesh" id="BoxMesh_na3ru"]
+size = Vector3(25, 0.1, 25)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_5hrwj"]
+size = Vector3(25, 0.1, 25)
+
+[node name="World" type="Node3D" unique_id=1665213158]
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=326700627]
+environment = SubResource("Environment_t2v0m")
+
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="." unique_id=1564661059]
+transform = Transform3D(-0.8660254, -0.43301278, 0.25, 0, 0.49999997, 0.86602545, -0.50000006, 0.75, -0.43301266, 0, 0, 0)
+shadow_enabled = true
+
+[node name="Floor" type="StaticBody3D" parent="." unique_id=779213925]
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="Floor" unique_id=816354466]
+mesh = SubResource("BoxMesh_na3ru")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Floor" unique_id=1984378034]
+shape = SubResource("BoxShape3D_5hrwj")
+debug_color = Color(0.81169957, 0.64477277, 0, 0.41960785)
+
+[node name="Floor2" type="StaticBody3D" parent="." unique_id=1449777954]
+transform = Transform3D(1, 0, 0, 0, -1.3992448, -0.546824, 0, -13.993575, 0.054677993, 0, 6.8209076, 3.9401073)
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="Floor2" unique_id=263020621]
+mesh = SubResource("BoxMesh_na3ru")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Floor2" unique_id=1266742932]
+shape = SubResource("BoxShape3D_5hrwj")
+debug_color = Color(0.81169957, 0.64477277, 0, 0.41960785)
+
+[node name="Player" parent="." unique_id=875272743 instance=ExtResource("1_nnsk1")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.8335619, 0)
