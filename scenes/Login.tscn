@@ -1,0 +1,274 @@
+[gd_scene format=3 uid="uid://elrnep7d1mic"]
+
+[ext_resource type="Script" uid="uid://cteh225dfdmub" path="res://scripts/main_menu.gd" id="1_p7dna"]
+[ext_resource type="Texture2D" uid="uid://b7jbbaolmsbs2" path="res://assets/im3age.png" id="2_cmygb"]
+[ext_resource type="AudioStream" uid="uid://5tftd543amq0" path="res://assets/Canción sin título (18 jul 2026 20%3A10).mp3" id="3_qbsxj"]
+[ext_resource type="Texture2D" uid="uid://com7854816qs1" path="res://assets/profl.png" id="4_unb0q"]
+[ext_resource type="FontFile" uid="uid://dfxajto5b4ave" path="res://assets/Fuentes/W95F.otf" id="5_7b01v"]
+[ext_resource type="Texture2D" uid="uid://ciugic2cbgyiw" path="res://assets/im1age.png" id="7_jj1jk"]
+[ext_resource type="Texture2D" uid="uid://bsdoguyhiqak7" path="res://assets/imagescz.png" id="9_3dvqp"]
+[ext_resource type="Script" uid="uid://b6lfi146fxg5o" path="res://scripts/menu_button.gd" id="10_bc0r4"]
+[ext_resource type="Texture2D" uid="uid://c0sdg43wrond4" path="res://assets/Error_icon_Windows_4.00.286_20190203_170934_crop4.png" id="10_egi27"]
+[ext_resource type="Texture2D" uid="uid://cncxv6ns7g7j5" path="res://assets/ILL_BE_THERE.png" id="11_7xj53"]
+[ext_resource type="Texture2D" uid="uid://h4p6poogl78c" path="res://assets/Windows_95_NOTEPAD.png" id="11_p7dna"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_mipys"]
+bg_color = Color(0.6, 0.6, 0.6, 0)
+
+[node name="MainMenu" type="Node2D" unique_id=1189038288]
+script = ExtResource("1_p7dna")
+
+[node name="SettingsButton2" type="Sprite2D" parent="." unique_id=1037494031]
+light_mask = 3
+visibility_layer = 3
+position = Vector2(584, 610)
+scale = Vector2(4.75969, 0.95)
+texture = ExtResource("2_cmygb")
+
+[node name="CanciónSinTítulo(18Jul202620_3a10)" type="AudioStreamPlayer" parent="." unique_id=1242294216]
+stream = ExtResource("3_qbsxj")
+autoplay = true
+playback_type = 1
+parameters/looping = true
+
+[node name="Profl" type="Sprite2D" parent="." unique_id=1246134024]
+position = Vector2(933.1875, 93.125015)
+scale = Vector2(0.6133367, 0.6629098)
+texture = ExtResource("4_unb0q")
+
+[node name="Label" type="Label" parent="Profl" unique_id=437611880]
+offset_left = -225.51775
+offset_top = -31.867104
+offset_right = 96.482254
+offset_bottom = 91.829956
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("5_7b01v")
+theme_override_font_sizes/font_size = 53
+text = "Not Logged in
+(0)"
+
+[node name="Logon" type="Sprite2D" parent="." unique_id=981119075]
+position = Vector2(339, 189.00002)
+scale = Vector2(0.98985803, 1.1393443)
+texture = ExtResource("4_unb0q")
+
+[node name="Windows95Notepad" type="Sprite2D" parent="Logon" unique_id=1396728023]
+position = Vector2(162.41351, 18.517853)
+scale = Vector2(0.20922633, 0.19785853)
+texture = ExtResource("11_p7dna")
+
+[node name="Label" type="Label" parent="Logon" unique_id=1233654305]
+offset_left = -236.18619
+offset_top = -113.926445
+offset_right = -73.22803
+offset_bottom = -68.17643
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_fonts/font = ExtResource("5_7b01v")
+theme_override_font_sizes/font_size = 36
+text = "Login"
+
+[node name="TextEdit" type="TextEdit" parent="Logon" unique_id=723310701]
+offset_left = -226.91824
+offset_top = -33.76786
+offset_right = 89.845795
+offset_bottom = 18.51786
+theme_override_fonts/font = ExtResource("5_7b01v")
+placeholder_text = "Username here"
+context_menu_enabled = false
+emoji_menu_enabled = false
+shortcut_keys_enabled = false
+selecting_enabled = false
+deselect_on_focus_loss_enabled = false
+drag_and_drop_selection_enabled = false
+empty_selection_clipboard_enabled = false
+tab_input_mode = false
+scroll_fit_content_height = true
+scroll_fit_content_width = true
+
+[node name="TextEdit2" type="TextEdit" parent="Logon" unique_id=538663709]
+offset_left = -226.91824
+offset_top = 20.696434
+offset_right = 89.845795
+offset_bottom = 72.98216
+theme_override_fonts/font = ExtResource("5_7b01v")
+placeholder_text = "Password here"
+context_menu_enabled = false
+emoji_menu_enabled = false
+shortcut_keys_enabled = false
+selecting_enabled = false
+deselect_on_focus_loss_enabled = false
+drag_and_drop_selection_enabled = false
+empty_selection_clipboard_enabled = false
+tab_input_mode = false
+scroll_fit_content_height = true
+scroll_fit_content_width = true
+
+[node name="Logon2" type="Sprite2D" parent="." unique_id=600874705]
+position = Vector2(836, 342)
+scale = Vector2(0.98985803, 1.1393443)
+texture = ExtResource("4_unb0q")
+
+[node name="Settings2" type="Button" parent="Logon2" unique_id=654061380]
+offset_left = -231.34634
+offset_top = 56.172638
+offset_right = -5.346344
+offset_bottom = 105.17264
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("5_7b01v")
+theme_override_font_sizes/font_size = 30
+text = "      Register"
+flat = true
+alignment = 0
+
+[node name="SettingsButton" type="Sprite2D" parent="Logon2/Settings2" unique_id=2122216385]
+show_behind_parent = true
+position = Vector2(112.5, 23.5)
+scale = Vector2(0.5813953, 0.6124995)
+texture = ExtResource("2_cmygb")
+
+[node name="Windows95Notepad" type="Sprite2D" parent="Logon2" unique_id=586215443]
+position = Vector2(162.41351, 18.517853)
+scale = Vector2(0.20922633, 0.19785853)
+texture = ExtResource("11_p7dna")
+
+[node name="Label" type="Label" parent="Logon2" unique_id=2105629134]
+offset_left = -236.18619
+offset_top = -113.926445
+offset_right = -73.22803
+offset_bottom = -68.17643
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_fonts/font = ExtResource("5_7b01v")
+theme_override_font_sizes/font_size = 36
+text = "Register"
+
+[node name="TextEdit" type="TextEdit" parent="Logon2" unique_id=984096726]
+offset_left = -227.30534
+offset_top = -60.561157
+offset_right = 89.458694
+offset_bottom = -8.275436
+theme_override_fonts/font = ExtResource("5_7b01v")
+placeholder_text = "Username here"
+context_menu_enabled = false
+emoji_menu_enabled = false
+shortcut_keys_enabled = false
+selecting_enabled = false
+deselect_on_focus_loss_enabled = false
+drag_and_drop_selection_enabled = false
+empty_selection_clipboard_enabled = false
+tab_input_mode = false
+scroll_fit_content_height = true
+scroll_fit_content_width = true
+
+[node name="TextEdit2" type="TextEdit" parent="Logon2" unique_id=936192618]
+offset_left = -227.30534
+offset_top = -3.5107803
+offset_right = 89.458694
+offset_bottom = 48.77495
+theme_override_fonts/font = ExtResource("5_7b01v")
+placeholder_text = "Password here"
+context_menu_enabled = false
+emoji_menu_enabled = false
+shortcut_keys_enabled = false
+selecting_enabled = false
+deselect_on_focus_loss_enabled = false
+drag_and_drop_selection_enabled = false
+empty_selection_clipboard_enabled = false
+tab_input_mode = false
+scroll_fit_content_height = true
+scroll_fit_content_width = true
+
+[node name="Settings" type="Button" parent="." unique_id=1865993055]
+offset_left = 855.0
+offset_top = 586.0
+offset_right = 1081.0
+offset_bottom = 635.0
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("5_7b01v")
+theme_override_font_sizes/font_size = 30
+text = "     Ajustes"
+flat = true
+alignment = 0
+
+[node name="SettingsButton" type="Sprite2D" parent="Settings" unique_id=924476568]
+show_behind_parent = true
+position = Vector2(112.5, 23.5)
+scale = Vector2(0.5813953, 0.6124995)
+texture = ExtResource("2_cmygb")
+
+[node name="SettingsPanel" type="Panel" parent="." unique_id=1628598090]
+visible = false
+offset_left = 108.0
+offset_top = 34.0
+offset_right = 623.0
+offset_bottom = 516.0
+theme_override_styles/panel = SubResource("StyleBoxFlat_mipys")
+
+[node name="SettingsBg" type="Sprite2D" parent="SettingsPanel" unique_id=814920445]
+show_behind_parent = true
+position = Vector2(259.99997, 241.49997)
+scale = Vector2(1.0987126, 1.0364807)
+texture = ExtResource("9_3dvqp")
+
+[node name="Button" type="Button" parent="SettingsPanel" unique_id=1254806301]
+layout_mode = 0
+offset_left = 30.0
+offset_top = 107.0
+offset_right = 332.0
+offset_bottom = 167.0
+
+[node name="MenuButton" type="MenuButton" parent="SettingsPanel/Button" unique_id=102691364]
+layout_mode = 0
+offset_right = 301.0
+offset_bottom = 61.0
+text = "Español (Spanish)"
+switch_on_hover = true
+item_count = 4
+popup/item_0/text = "Español (Spanish)"
+popup/item_0/id = 0
+popup/item_1/text = "Polski (Polish)"
+popup/item_1/id = 1
+popup/item_2/text = "English (Inglés)"
+popup/item_2/id = 2
+popup/item_3/text = "Deutsch (German)"
+popup/item_3/id = 3
+script = ExtResource("10_bc0r4")
+
+[node name="Label" type="Label" parent="SettingsPanel" unique_id=224958140]
+layout_mode = 0
+offset_left = 33.0
+offset_top = 81.0
+offset_right = 329.0
+offset_bottom = 104.0
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+text = "Idioma"
+
+[node name="Bg" type="Sprite2D" parent="." unique_id=538441706]
+show_behind_parent = true
+light_mask = 2
+visibility_layer = 2
+position = Vector2(579, 298)
+scale = Vector2(0.59583336, 0.6009259)
+texture = ExtResource("11_7xj53")
+
+[node name="Bar" type="Sprite2D" parent="." unique_id=1793568500]
+position = Vector2(-70.99477, 326.83606)
+rotation = 3.1415927
+scale = Vector2(0.65972, 11.806694)
+texture = ExtResource("7_jj1jk")
+
+[node name="Bar2" type="Sprite2D" parent="." unique_id=1395781117]
+position = Vector2(1222.0001, 327)
+scale = Vector2(0.65972, 11.806694)
+texture = ExtResource("7_jj1jk")
+
+[node name="Profl2" type="Sprite2D" parent="." unique_id=660067294]
+visible = false
+position = Vector2(580.8362, -154.6837)
+rotation = 3.1415927
+scale = Vector2(3.6252306, 1.6342493)
+texture = ExtResource("4_unb0q")
+
+[node name="Oip1646765300RemovebgPreview" type="Sprite2D" parent="." unique_id=83653101]
+position = Vector2(1033, 107)
+scale = Vector2(0.23600014, 0.24799997)
+texture = ExtResource("10_egi27")

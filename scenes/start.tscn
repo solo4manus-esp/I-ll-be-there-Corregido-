@@ -1,0 +1,70 @@
+[gd_scene format=3 uid="uid://dsxbinmevuatb"]
+
+[ext_resource type="Texture2D" uid="uid://bsdoguyhiqak7" path="res://assets/imagescz.png" id="2_kdmts"]
+[ext_resource type="VideoStream" uid="uid://erh2e2xo6e4b" path="res://assets/Nagrywanie ekranu 2026-07-20 182044.ogv" id="4_kdmts"]
+[ext_resource type="Texture2D" uid="uid://o0vsjod6urac" path="res://assets/pobrane (2).png" id="4_y16t7"]
+[ext_resource type="Texture2D" uid="uid://brclulspc6dg0" path="res://assets/sLOGO.png" id="5_0auqf"]
+[ext_resource type="Script" uid="uid://ugt47na8a01e" path="res://scripts/fade_entering.gd" id="6_y16t7"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_rn5gf"]
+bg_color = Color(0.4392157, 0.5019608, 0.7137255, 1)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_rn5gf"]
+texture = ExtResource("2_kdmts")
+
+[sub_resource type="Environment" id="Environment_rn5gf"]
+background_mode = 1
+background_color = Color(0.13811678, 0.5006939, 0.846413, 1)
+background_energy_multiplier = 1.26
+
+[node name="Start" type="Node3D" unique_id=946667652]
+
+[node name="Node2D" type="Node2D" parent="." unique_id=184304080]
+script = ExtResource("6_y16t7")
+
+[node name="Label" type="Label" parent="Node2D" unique_id=417929538]
+offset_right = 1153.0
+offset_bottom = 648.0
+theme_override_font_sizes/font_size = 92
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Panel" type="Panel" parent="Node2D/Label" unique_id=1301654351]
+show_behind_parent = true
+layout_mode = 0
+offset_left = -10.0
+offset_top = -8.0
+offset_right = 1157.0
+offset_bottom = 651.0
+theme_override_styles/panel = SubResource("StyleBoxFlat_rn5gf")
+
+[node name="Panel" type="Panel" parent="Node2D" unique_id=1857636205]
+visible = false
+top_level = true
+offset_left = 1.0
+offset_right = 1156.0
+offset_bottom = 651.0
+theme_override_styles/panel = SubResource("StyleBoxTexture_rn5gf")
+
+[node name="Pobrane(2)" type="Sprite2D" parent="Node2D/Panel" unique_id=1775901774]
+position = Vector2(611, 215)
+scale = Vector2(1.9020408, 2.1451614)
+texture = ExtResource("4_y16t7")
+
+[node name="VideoStreamPlayer" type="VideoStreamPlayer" parent="Node2D/Panel" unique_id=675305724]
+visible = false
+top_level = true
+layout_mode = 0
+offset_left = 3.0
+offset_top = 6.0
+offset_right = 771.0
+offset_bottom = 412.0
+stream = ExtResource("4_kdmts")
+
+[node name="Logo" type="Sprite2D" parent="Node2D" unique_id=1553740924]
+position = Vector2(581, 315)
+scale = Vector2(0.6570443, 0.6800006)
+texture = ExtResource("5_0auqf")
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=375174265]
+environment = SubResource("Environment_rn5gf")

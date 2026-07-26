@@ -1,0 +1,77 @@
+[gd_scene format=3 uid="uid://u0un5vavvnew"]
+
+[ext_resource type="Script" uid="uid://b8fek1bj2nqjy" path="res://scripts/ControladorMenu.gd" id="1_fnwlw"]
+[ext_resource type="Script" uid="uid://b82smc8hgq0u3" path="res://scenes/transicioninicio.gd" id="1_xaskr"]
+[ext_resource type="Texture2D" uid="uid://cncxv6ns7g7j5" path="res://assets/ILL_BE_THERE.png" id="2_2ue1o"]
+[ext_resource type="Texture2D" uid="uid://dyn80xhxbtf2t" path="res://assets/MainMenuAssets/Captura_de_pantalla_2026-07-22_164334-removebg-preview.png" id="2_r2beg"]
+[ext_resource type="Texture2D" uid="uid://ciugic2cbgyiw" path="res://assets/im1age.png" id="3_7m6wc"]
+[ext_resource type="Texture2D" uid="uid://b0ebjrnk8exxh" path="res://assets/MainMenuAssets/Captura_de_pantalla_2026-07-22_164355-removebg-preview.png" id="3_n8mkc"]
+[ext_resource type="Texture2D" uid="uid://3mvypj7s5wve" path="res://assets/MainMenuAssets/Captura_de_pantalla_2026-07-22_164415-removebg-preview.png" id="4_7m6wc"]
+[ext_resource type="Texture2D" uid="uid://dk54wvh8p4hav" path="res://assets/MainMenuAssets/Captura_de_pantalla_2026-07-22_164420-removebg-preview.png" id="5_xaskr"]
+[ext_resource type="Texture2D" uid="uid://dgcu3mdxv8pik" path="res://assets/MainMenuAssets/QUICKMATCHICON.png" id="8_0c7d6"]
+[ext_resource type="Texture2D" uid="uid://dxgbae3s5ifk5" path="res://assets/MainMenuAssets/PLACEHOLDER.png" id="9_0c7d6"]
+
+[node name="Menu" type="Node2D" unique_id=236372111]
+script = ExtResource("1_fnwlw")
+
+[node name="Fondo" type="Sprite2D" parent="." unique_id=1739716982]
+position = Vector2(585.50006, 323.5)
+scale = Vector2(0.5953125, 0.5935185)
+texture = ExtResource("2_2ue1o")
+
+[node name="Bar" type="Sprite2D" parent="." unique_id=185775868]
+position = Vector2(10, 364.00003)
+rotation = -3.1415925
+scale = Vector2(0.88032216, 11.806693)
+texture = ExtResource("3_7m6wc")
+
+[node name="ContenedorOpciones" type="Node2D" parent="." unique_id=1813136253]
+position = Vector2(61, 158)
+
+[node name="Opcion1" type="Sprite2D" parent="ContenedorOpciones" unique_id=2082605357]
+position = Vector2(6.530998, 363.082)
+scale = Vector2(0.294, 0.3)
+texture = ExtResource("2_r2beg")
+
+[node name="Opcion2" type="Sprite2D" parent="ContenedorOpciones" unique_id=205142205]
+position = Vector2(0.53099823, 270.08197)
+scale = Vector2(0.294, 0.29999998)
+texture = ExtResource("3_n8mkc")
+
+[node name="Opcion3" type="Sprite2D" parent="ContenedorOpciones" unique_id=1867617808]
+position = Vector2(5.530998, 167.082)
+scale = Vector2(0.294, 0.3)
+texture = ExtResource("4_7m6wc")
+
+[node name="Opcion4" type="Sprite2D" parent="ContenedorOpciones" unique_id=488292601]
+position = Vector2(5, 56.000023)
+scale = Vector2(0.294, 0.3)
+texture = ExtResource("5_xaskr")
+
+[node name="ContenedorImagenes" type="Node2D" parent="." unique_id=76110210]
+
+[node name="Opcion1" type="Sprite2D" parent="ContenedorImagenes" unique_id=2009242470]
+position = Vector2(658.00006, 316)
+scale = Vector2(0.54485714, 0.55135715)
+texture = ExtResource("8_0c7d6")
+
+[node name="Opcion2" type="Sprite2D" parent="ContenedorImagenes" unique_id=234587211]
+visible = false
+position = Vector2(737, 287)
+scale = Vector2(0.6614286, 0.6242857)
+texture = ExtResource("9_0c7d6")
+
+[node name="Opcion3" type="Sprite2D" parent="ContenedorImagenes" unique_id=1665841769]
+visible = false
+position = Vector2(737, 287)
+scale = Vector2(0.6614286, 0.6242857)
+texture = ExtResource("9_0c7d6")
+
+[node name="Opcion4" type="Sprite2D" parent="ContenedorImagenes" unique_id=1262207235]
+visible = false
+position = Vector2(737, 287)
+scale = Vector2(0.6614286, 0.6242857)
+texture = ExtResource("9_0c7d6")
+
+[node name="Transition" type="Node2D" parent="." unique_id=1808652384]
+script = ExtResource("1_xaskr")

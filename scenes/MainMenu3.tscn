@@ -1,0 +1,287 @@
+[gd_scene format=3 uid="uid://b0q1vynf3rt36"]
+
+[ext_resource type="Script" uid="uid://cteh225dfdmub" path="res://scripts/main_menu.gd" id="1_keffs"]
+[ext_resource type="Texture2D" uid="uid://b7jbbaolmsbs2" path="res://assets/im3age.png" id="2_knj7r"]
+[ext_resource type="AudioStream" uid="uid://5tftd543amq0" path="res://assets/Canción sin título (18 jul 2026 20%3A10).mp3" id="3_3wxqa"]
+[ext_resource type="Texture2D" uid="uid://com7854816qs1" path="res://assets/profl.png" id="4_n1py7"]
+[ext_resource type="FontFile" uid="uid://dfxajto5b4ave" path="res://assets/Fuentes/W95F.otf" id="5_atp8e"]
+[ext_resource type="FontFile" uid="uid://bwcgkrve2rwtv" path="res://assets/Infierno.ttf" id="6_topj4"]
+[ext_resource type="Texture2D" uid="uid://ciugic2cbgyiw" path="res://assets/im1age.png" id="7_iiwue"]
+[ext_resource type="Texture2D" uid="uid://d33u3m7kwwk3s" path="res://assets/im2age.png" id="8_3t0ye"]
+[ext_resource type="Texture2D" uid="uid://bsdoguyhiqak7" path="res://assets/imagescz.png" id="9_4gujh"]
+[ext_resource type="Script" uid="uid://b6lfi146fxg5o" path="res://scripts/menu_button.gd" id="10_hipm6"]
+[ext_resource type="Texture2D" uid="uid://cncxv6ns7g7j5" path="res://assets/ILL_BE_THERE.png" id="11_vo7t1"]
+[ext_resource type="Texture2D" uid="uid://dbl6gfig4khcr" path="res://assets/OIP-1646765300-removebg-preview.png" id="12_3aowk"]
+[ext_resource type="Texture2D" uid="uid://dyn80xhxbtf2t" path="res://assets/MainMenuAssets/Captura_de_pantalla_2026-07-22_164334-removebg-preview.png" id="13_3t0ye"]
+[ext_resource type="Texture2D" uid="uid://b0ebjrnk8exxh" path="res://assets/MainMenuAssets/Captura_de_pantalla_2026-07-22_164355-removebg-preview.png" id="14_4gujh"]
+[ext_resource type="Texture2D" uid="uid://3mvypj7s5wve" path="res://assets/MainMenuAssets/Captura_de_pantalla_2026-07-22_164415-removebg-preview.png" id="15_hipm6"]
+[ext_resource type="Texture2D" uid="uid://dk54wvh8p4hav" path="res://assets/MainMenuAssets/Captura_de_pantalla_2026-07-22_164420-removebg-preview.png" id="16_vo7t1"]
+[ext_resource type="Texture2D" uid="uid://dgcu3mdxv8pik" path="res://assets/MainMenuAssets/QUICKMATCHICON.png" id="17_3aowk"]
+[ext_resource type="Texture2D" uid="uid://dxgbae3s5ifk5" path="res://assets/MainMenuAssets/PLACEHOLDER.png" id="18_cvxq6"]
+[ext_resource type="Script" uid="uid://b82smc8hgq0u3" path="res://scenes/transicioninicio.gd" id="19_57cum"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_mipys"]
+bg_color = Color(0.6, 0.6, 0.6, 0)
+
+[node name="MainMenu" type="Node2D" unique_id=1189038288]
+script = ExtResource("1_keffs")
+
+[node name="SettingsButton2" type="Sprite2D" parent="." unique_id=1037494031]
+light_mask = 3
+visibility_layer = 3
+position = Vector2(604, 610)
+scale = Vector2(4.75969, 0.95)
+texture = ExtResource("2_knj7r")
+
+[node name="CanciónSinTítulo(18Jul202620_3a10)" type="AudioStreamPlayer" parent="." unique_id=1242294216]
+stream = ExtResource("3_3wxqa")
+autoplay = true
+playback_type = 1
+parameters/looping = true
+
+[node name="Profl" type="Sprite2D" parent="." unique_id=1246134024]
+position = Vector2(901, 112.00001)
+scale = Vector2(0.78042614, 0.8340164)
+texture = ExtResource("4_n1py7")
+
+[node name="Label" type="Label" parent="Profl" unique_id=437611880]
+offset_left = -225.51775
+offset_top = -59.950867
+offset_right = 110.196304
+offset_bottom = -20.950867
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("5_atp8e")
+theme_override_font_sizes/font_size = 51
+text = "Playername"
+
+[node name="Label2" type="Label" parent="Profl" unique_id=1799506452]
+offset_left = -220.39235
+offset_top = -26.37839
+offset_right = 107.63359
+offset_bottom = 12.621611
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("6_topj4")
+theme_override_font_sizes/font_size = 19
+
+[node name="QuickMatch" type="Button" parent="." unique_id=51798654]
+offset_left = 100.0
+offset_top = 224.0
+offset_right = 474.0
+offset_bottom = 301.7638
+scale = Vector2(1, 0.9387404)
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("5_atp8e")
+theme_override_font_sizes/font_size = 43
+text = "   Partida Rápida"
+flat = true
+alignment = 0
+
+[node name="PartidaRapidaButton" type="Sprite2D" parent="QuickMatch" unique_id=512276925]
+show_behind_parent = true
+position = Vector2(187.5, 37.01769)
+scale = Vector2(0.9664949, 1.0060763)
+texture = ExtResource("7_iiwue")
+
+[node name="QuickMatch2" type="Button" parent="." unique_id=242391272]
+offset_left = 399.0
+offset_top = 582.0
+offset_right = 721.0
+offset_bottom = 639.5239
+scale = Vector2(1, 0.9387404)
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("5_atp8e")
+theme_override_font_sizes/font_size = 33
+text = "    Partida Rápida"
+flat = true
+alignment = 0
+
+[node name="PartidaRapidaButton" type="Sprite2D" parent="QuickMatch2" unique_id=1852524976]
+show_behind_parent = true
+position = Vector2(160.99997, 29.294558)
+scale = Vector2(0.829897, 0.7233229)
+texture = ExtResource("7_iiwue")
+
+[node name="Lobbies" type="Button" parent="." unique_id=1628185912]
+offset_left = 100.0
+offset_top = 303.0
+offset_right = 429.7716
+offset_bottom = 370.1112
+scale = Vector2(1, 0.9387404)
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("5_atp8e")
+theme_override_font_sizes/font_size = 38
+text = "Salas"
+flat = true
+language = "nr_ES"
+
+[node name="SalasButton" type="Sprite2D" parent="Lobbies" unique_id=1997021228]
+show_behind_parent = true
+position = Vector2(164.99997, 33.5556)
+scale = Vector2(0.85271317, 0.81842995)
+texture = ExtResource("8_3t0ye")
+
+[node name="Lobbies2" type="Button" parent="." unique_id=1944244319]
+offset_left = 108.0
+offset_top = 582.00006
+offset_right = 392.0
+offset_bottom = 640.5892
+scale = Vector2(1, 0.9387404)
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("5_atp8e")
+theme_override_font_sizes/font_size = 38
+text = "Salas"
+flat = true
+language = "nr_ES"
+
+[node name="SalasButton" type="Sprite2D" parent="Lobbies2" unique_id=961485920]
+show_behind_parent = true
+position = Vector2(141.5, 28.22925)
+scale = Vector2(0.7364341, 0.71450186)
+texture = ExtResource("8_3t0ye")
+
+[node name="Settings" type="Button" parent="." unique_id=1865993055]
+offset_left = 875.0
+offset_top = 586.0
+offset_right = 1101.0
+offset_bottom = 635.0
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("5_atp8e")
+theme_override_font_sizes/font_size = 30
+text = "     Ajustes"
+flat = true
+alignment = 0
+
+[node name="SettingsButton" type="Sprite2D" parent="Settings" unique_id=924476568]
+show_behind_parent = true
+position = Vector2(112.5, 23.5)
+scale = Vector2(0.5813953, 0.6124995)
+texture = ExtResource("2_knj7r")
+
+[node name="SettingsPanel" type="Panel" parent="." unique_id=1628598090]
+visible = false
+offset_left = 108.0
+offset_top = 34.0
+offset_right = 623.0
+offset_bottom = 516.0
+theme_override_styles/panel = SubResource("StyleBoxFlat_mipys")
+
+[node name="SettingsBg" type="Sprite2D" parent="SettingsPanel" unique_id=814920445]
+show_behind_parent = true
+position = Vector2(259.99997, 241.49997)
+scale = Vector2(1.0987126, 1.0364807)
+texture = ExtResource("9_4gujh")
+
+[node name="Button" type="Button" parent="SettingsPanel" unique_id=1254806301]
+layout_mode = 0
+offset_left = 30.0
+offset_top = 107.0
+offset_right = 332.0
+offset_bottom = 167.0
+
+[node name="MenuButton" type="MenuButton" parent="SettingsPanel/Button" unique_id=102691364]
+layout_mode = 0
+offset_right = 301.0
+offset_bottom = 61.0
+text = "Español (Spanish)"
+switch_on_hover = true
+item_count = 4
+popup/item_0/text = "Español (Spanish)"
+popup/item_0/id = 0
+popup/item_1/text = "Polski (Polish)"
+popup/item_1/id = 1
+popup/item_2/text = "English (Inglés)"
+popup/item_2/id = 2
+popup/item_3/text = "Deutsch (German)"
+popup/item_3/id = 3
+script = ExtResource("10_hipm6")
+
+[node name="Label" type="Label" parent="SettingsPanel" unique_id=224958140]
+layout_mode = 0
+offset_left = 33.0
+offset_top = 81.0
+offset_right = 329.0
+offset_bottom = 104.0
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+text = "Idioma"
+
+[node name="Bg" type="Sprite2D" parent="." unique_id=538441706]
+show_behind_parent = true
+light_mask = 2
+visibility_layer = 2
+position = Vector2(579, 298)
+scale = Vector2(0.59583336, 0.6009259)
+texture = ExtResource("11_vo7t1")
+
+[node name="Bar" type="Sprite2D" parent="." unique_id=1793568500]
+position = Vector2(-53.357315, 326.83606)
+rotation = 3.1415927
+scale = Vector2(0.7506347, 11.806694)
+texture = ExtResource("7_iiwue")
+
+[node name="Bar2" type="Sprite2D" parent="." unique_id=1395781117]
+position = Vector2(1226.9929, 327)
+scale = Vector2(0.63398415, 11.806694)
+texture = ExtResource("7_iiwue")
+
+[node name="Profl2" type="Sprite2D" parent="." unique_id=660067294]
+visible = false
+position = Vector2(580.8362, -154.6837)
+rotation = 3.1415927
+scale = Vector2(3.6252306, 1.6342493)
+texture = ExtResource("4_n1py7")
+
+[node name="Oip1646765300RemovebgPreview" type="Sprite2D" parent="." unique_id=83653101]
+position = Vector2(1016.99994, 131)
+scale = Vector2(0.19409285, 0.17721519)
+texture = ExtResource("12_3aowk")
+
+[node name="ContenedorOpciones" type="Node2D" parent="." unique_id=673659491]
+position = Vector2(61, 158)
+
+[node name="Opcion1" type="Sprite2D" parent="ContenedorOpciones" unique_id=812986300]
+position = Vector2(-14.469002, 363.18198)
+scale = Vector2(0.294, 0.3)
+texture = ExtResource("13_3t0ye")
+
+[node name="Opcion2" type="Sprite2D" parent="ContenedorOpciones" unique_id=752768312]
+position = Vector2(-20.469002, 270.18195)
+scale = Vector2(0.294, 0.29999998)
+texture = ExtResource("14_4gujh")
+
+[node name="Opcion3" type="Sprite2D" parent="ContenedorOpciones" unique_id=176389854]
+position = Vector2(-15.469002, 167.18198)
+scale = Vector2(0.294, 0.3)
+texture = ExtResource("15_hipm6")
+
+[node name="Opcion4" type="Sprite2D" parent="ContenedorOpciones" unique_id=2065896369]
+position = Vector2(-16, 56.1)
+scale = Vector2(0.294, 0.3)
+texture = ExtResource("16_vo7t1")
+
+[node name="ContenedorImagenes" type="Node2D" parent="." unique_id=1003321156]
+
+[node name="Opcion1" type="Sprite2D" parent="ContenedorImagenes" unique_id=568224175]
+position = Vector2(658.00006, 316)
+scale = Vector2(0.54485714, 0.55135715)
+texture = ExtResource("17_3aowk")
+
+[node name="Opcion2" type="Sprite2D" parent="ContenedorImagenes" unique_id=475181263]
+visible = false
+position = Vector2(737, 287)
+scale = Vector2(0.6614286, 0.6242857)
+texture = ExtResource("18_cvxq6")
+
+[node name="Opcion3" type="Sprite2D" parent="ContenedorImagenes" unique_id=614250192]
+visible = false
+position = Vector2(737, 287)
+scale = Vector2(0.6614286, 0.6242857)
+texture = ExtResource("18_cvxq6")
+
+[node name="Opcion4" type="Sprite2D" parent="ContenedorImagenes" unique_id=895813620]
+visible = false
+position = Vector2(737, 287)
+scale = Vector2(0.6614286, 0.6242857)
+texture = ExtResource("18_cvxq6")
+
+[node name="Transition" type="Node2D" parent="." unique_id=1794886907]
+script = ExtResource("19_57cum")
